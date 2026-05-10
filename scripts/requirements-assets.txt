@@ -1,0 +1,6 @@
+# For scripts/extract_banner_and_logo.py — use project venv:
+#   python3 -m venv .venv && .venv/bin/pip install -r scripts/requirements-assets.txt
+
+Pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.10.0
